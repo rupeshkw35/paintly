@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Inter, Poppins } from "next/font/google";
-import type { ReactNode } from "react";
+import type { MouseEvent, ReactNode } from "react";
 import { useEffect, useRef, useState } from "react";
 import rawContent from "@/data/content.json";
 import type { ContentData, FooterVariantData } from "@/data/type";
@@ -123,6 +123,39 @@ const SOCIAL_ICONS: Record<string, () => ReactNode> = {
 
 const COLUMN_SPANS = ["lg:col-span-2", "lg:col-span-3"];
 
+/** "/gallery", "#gallery" and "/#gallery" all point to id="gallery". "/" means the top. */
+function getSectionId(href: string, pathname: string): string | null {
+  if (!href.startsWith("/") && !href.startsWith("#")) return null;
+  const [path, hash] = href.split("#");
+  if (hash) return path === "" || path === "/" || path === pathname ? hash : null;
+  return path.slice(1);
+}
+
+// Scrolls to the section if it is on this page. Otherwise the link opens as usual.
+function handleSectionClick(event: MouseEvent<HTMLAnchorElement>, href: string) {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+  const { pathname } = window.location;
+  const id = getSectionId(href, pathname);
+  if (id === null) return;
+  const section = id ? document.getElementById(id) : null;
+  if (id ? !section : pathname !== "/") return;
+
+  event.preventDefault();
+
+  let top = 0;
+  if (section) {
+    // Leave room for the fixed header.
+    const headerHeight = document.querySelector<HTMLElement>("header")?.offsetHeight ?? 0;
+    const padding = parseFloat(getComputedStyle(section).paddingTop) || 0;
+    top = section.getBoundingClientRect().top + window.scrollY - Math.max(0, headerHeight - padding);
+  }
+
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.history.replaceState(null, "", id ? `#${id}` : pathname);
+  window.scrollTo({ top, behavior: reduced ? "auto" : "smooth" });
+}
+
 export default function Footer({
   data = defaultFooterData,
 }: {
@@ -196,6 +229,7 @@ export default function Footer({
             >
               <Link
                 href={data.logoHref}
+                onClick={(event) => handleSectionClick(event, data.logoHref)}
                 aria-label={data.logoAlt}
                 className="inline-flex focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
@@ -259,6 +293,7 @@ export default function Footer({
                       <li key={link.name}>
                         <Link
                           href={link.href}
+                          onClick={(event) => handleSectionClick(event, link.href)}
                           className="group/link inline-flex min-h-[44px] items-center text-[15px] text-white/80 transition-colors duration-300 focus-visible:text-white focus-visible:outline-none lg:min-h-[36px]"
                         >
                           <span

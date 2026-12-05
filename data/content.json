@@ -553,14 +553,14 @@
               {
                 "icon": "phone",
                 "label": "Call us",
-                "value": "+1 (555) 014-2290",
-                "href": "tel:+15550142290"
+                "value": "+1 000-000-000",
+                "href": "tel:+1000-000-000"
               },
               {
                 "icon": "mail",
                 "label": "Email us",
-                "value": "hello@paintly.com",
-                "href": "mailto:hello@paintly.com"
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
               },
               {
                 "icon": "pin",
@@ -707,14 +707,14 @@
               {
                 "icon": "phone",
                 "label": "Call us",
-                "value": "+1 (555) 014-2290",
-                "href": "tel:+15550142290"
+                "value": "+1 000-000-000",
+                "href": "tel:+1000-000-000"
               },
               {
                 "icon": "mail",
                 "label": "Email us",
-                "value": "hello@paintly.com",
-                "href": "mailto:hello@paintly.com"
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
               },
               {
                 "icon": "pin",
