@@ -1,0 +1,772 @@
+{
+  "Paintly": {
+    "metadata": {
+      "title": "Paintly | Transform Your Space with Color",
+      "description": "Professional painting services for homes and offices. Beautiful spaces, happier you."
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "PaintlyHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Paintly",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About",
+                "href": "/#about"
+              }
+              ,
+              {
+                "name": "Services",
+                "href": "/#services"
+              },
+              {
+                "name": "Gallery",
+                "href": "/#gallery"
+              },
+              {
+                "name": "Reviews",
+                "href": "/#testimonial"}
+            ],
+            "button": "Contact",
+            "buttonHref": "/#contact"
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "PaintlyHero1": {
+            "backgroundImage": "/hero.webp",
+            "backgroundAlt": "Professional painter rolling bright yellow paint on a vibrant blue background",
+            "headingLine1": "Transform Your",
+            "headingLine2Prefix": "Space with",
+            "headingHighlight": "Color",
+            "descriptionLine1": "Professional painting services for homes and offices.",
+            "descriptionLine2": "Beautiful spaces, happier you.",
+            "primaryButton": "Get a Free Quote",
+            "primaryButtonHref": "/contact",
+            "videoButton": "Watch Video",
+            "videoModalTitle": "Paintly — Transform Your Space with Color",
+            "videoModalDescription": "Discover how our verified painting professionals deliver crisp finishes, premium paints, and on-time service for every home and office.",
+            "videoModalCloseLabel": "Close video modal",
+            "videoPoster": "/hero.webp",
+            "features": [
+              {
+                "icon": "shield",
+                "line1": "Trusted &",
+                "line2": "Verified Professionals"
+              },
+              {
+                "icon": "roller",
+                "line1": "Premium Quality",
+                "line2": "Paints"
+              },
+              {
+                "icon": "clock",
+                "line1": "On-Time",
+                "line2": "Service"
+              },
+              {
+                "icon": "home",
+                "line1": "100% Satisfaction",
+                "line2": "Guaranteed"
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "PaintlyAbout1": {
+            "eyebrow": "About Paintly",
+            "headingPrefix": "Bringing Joy and",
+            "headingHighlight": "Craftsmanship",
+            "headingSuffix": "to Every Wall",
+            "description": "At Paintly, we believe a fresh coat of paint does more than refresh a room—it transforms how you feel in your space. For over a decade, our vetted painters have paired zero-VOC premium finishes with spotless preparation and respectful, on-time execution.",
+            "secondaryDescription": "From cozy living rooms to multi-floor commercial offices, we handle surface prep, color consultation, and final inspection with unwavering care.",
+            "image": "/about.webp",
+            "imageAlt": "Paintly craftsperson applying vibrant yellow paint with precision roller work",
+            "experienceNumber": "12+",
+            "experienceLabel": "Years of Painting Excellence",
+            "badgeTitle": "Color Match Studio",
+            "badgeSubtitle": "Curated low-VOC palettes",
+            "highlights": [
+              {
+                "icon": "palette",
+                "title": "Tailored Color Guidance",
+                "description": "Complimentary shade matching to suit your natural light and interiors."
+              },
+              {
+                "icon": "brush",
+                "title": "Spotless Surface Prep",
+                "description": "Thorough masking, sanding, and priming before a single drop of paint."
+              },
+              {
+                "icon": "award",
+                "title": "Eco-Safe Formulations",
+                "description": "Low-odor, durable paints safe for families, pets, and busy offices."
+              },
+              {
+                "icon": "sparkles",
+                "title": "Clean Walkthrough Finish",
+                "description": "Daily site tidy-ups and a detailed final inspection before sign-off."
+              }
+            ],
+            "stats": [
+              {
+                "value": "2,500+",
+                "label": "Spaces Transformed"
+              },
+              {
+                "value": "98%",
+                "label": "Client Satisfaction"
+              },
+              {
+                "value": "50+",
+                "label": "Verified Painters"
+              }
+            ],
+            "primaryButton": "Get a Free Quote",
+            "primaryButtonHref": "/contact",
+            "secondaryButton": "Explore Services",
+            "secondaryButtonHref": "/services"
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "PaintlyServices1": {
+            "eyebrow": "Our Services",
+            "headingPrefix": "Tailored Painting",
+            "headingHighlight": "Solutions",
+            "headingSuffix": "for Every Space",
+            "description": "Whether refreshing a single room or coating an entire commercial property, our specialists deliver crisp lines, lasting durability, and spotless cleanups.",
+            "items": [
+              {
+                "icon": "interior",
+                "tag": "Most Popular",
+                "featured": true,
+                "title": "Interior Painting",
+                "description": "Crisp walls, ceilings, baseboards, and trim finished with zero-VOC, washable coatings for everyday living.",
+                "points": [
+                  "Furniture protection & clean masking",
+                  "Smooth matte, eggshell & satin finishes"
+                ],
+                "linkText": "Book Interior Painting",
+                "href": "/services/interior-painting",
+                "image": "/service-4.webp"
+              },
+              {
+                "icon": "exterior",
+                "tag": "Weather-Shield",
+                "title": "Exterior Painting",
+                "description": "UV-stable, moisture-resistant exterior systems engineered to protect siding, stucco, brick, and trim year-round.",
+                "points": [
+                  "Power washing & crack sealing prep",
+                  "Fade-resistant multi-season formulas"
+                ],
+                "linkText": "Book Exterior Painting",
+                "href": "/services/exterior-painting",
+                "image": "/service-5.webp"
+              },
+              {
+                "icon": "commercial",
+                "tag": "After-Hours",
+                "title": "Commercial & Office",
+                "description": "Low-odor, fast-turnaround painting for offices, studios, and retail spaces scheduled around your business hours.",
+                "points": [
+                  "Evening & weekend crew availability",
+                  "Zero disruption to daily operations"
+                ],
+                "linkText": "Request Commercial Quote",
+                "href": "/services/commercial-painting",
+                "image": "/service-2.webp"
+              },
+              {
+                "icon": "cabinet",
+                "tag": "Factory Finish",
+                "title": "Cabinet Refinishing",
+                "description": "Fine-finish sprayed enamels that transform dated kitchen cabinets, bath vanities, and built-ins at a fraction of replacement cost.",
+                "points": [
+                  "Hardware labeling & dust-free sanding",
+                  "Chip-resistant polyurethane topcoats"
+                ],
+                "linkText": "Explore Cabinet Refinishing",
+                "href": "/services/cabinet-refinishing",
+                "image": "/service-1.webp"
+              },
+              {
+                "icon": "color",
+                "tag": "Complimentary",
+                "title": "Color Consultation",
+                "description": "Guided palette selection tested directly against your natural daylight, flooring, and furnishings before final commitment.",
+                "points": [
+                  "On-wall sample swatch testing",
+                  "Room-by-room sheen pairing"
+                ],
+                "linkText": "Schedule Color Session",
+                "href": "/services/color-consultation",
+                "image": "/service-2.webp"
+              },
+              {
+                "icon": "texture",
+                "tag": "Custom Craft",
+                "title": "Accent & Feature Walls",
+                "description": "Elevated limewash, Venetian plaster, and precision geometric wall treatments crafted to anchor your favorite rooms.",
+                "points": [
+                  "Artisanal textures & bold color blocks",
+                  "Razor-sharp laser-guided edges"
+                ],
+                "linkText": "View Custom Finishes",
+                "href": "/services/accent-walls",
+                "image": "/service-6.webp"
+              }
+            ],
+            "ctaHeading": "Not sure which service or finish fits your space?",
+            "ctaDescription": "Book a complimentary walkthrough and receive a clear, itemized estimate within 24 hours.",
+            "ctaButton": "Get a Free Quote",
+            "ctaButtonHref": "/contact",
+            "ctaSecondaryButton": "Book a Service",
+            "ctaSecondaryButtonHref": "/book-a-service"
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "PaintlyGallery1": {
+            "eyebrow": "Our Gallery",
+            "headingPrefix": "Spaces Brought to",
+            "headingHighlight": "Life",
+            "headingSuffix": "with Color",
+            "description": "Explore recent residential and commercial transformations crafted with crisp cut lines, curated palettes, and lasting finishes.",
+            "allCategory": "All",
+            "categories": [
+              "All",
+              "Interior",
+              "Exterior",
+              "Commercial",
+              "Cabinets"
+            ],
+            "viewProjectLabel": "View Project",
+            "finishLabel": "Finish",
+            "durationLabel": "Timeline",
+            "paletteLabel": "Palette Used",
+            "closeModalLabel": "Close project preview",
+            "prevModalLabel": "Previous project",
+            "nextModalLabel": "Next project",
+            "items": [
+              {
+                "id": "sunlit-living-studio",
+                "title": "Sunlit Living & Accent Wall",
+                "category": "Interior",
+                "location": "Oakridge Residence",
+                "duration": "2 Days",
+                "finish": "Zero-VOC Matte",
+                "summary": "Warm sunshine accent wall balanced with crisp cloud-white ceilings and razor-sharp trim lines.",
+                "image": "/hero.webp",
+                "imageAlt": "Painter applying vibrant yellow accent paint over blue wall",
+                "objectPosition": "82% 22%",
+                "palette": [
+                  "#0166E4",
+                  "#FFD938",
+                  "#F8FBFE"
+                ],
+                "featured": true
+              },
+              {
+                "id": "coastal-facade-refresh",
+                "title": "Coastal Facade Refresh",
+                "category": "Exterior",
+                "location": "Harbor View Villa",
+                "duration": "4 Days",
+                "finish": "Weather-Shield Satin",
+                "summary": "Full exterior power wash, stucco patching, and UV-resistant blue and bright white coastal trim.",
+                "image": "/hero.webp",
+                "imageAlt": "Bright sky-blue and white exterior painting finish",
+                "objectPosition": "38% 35%",
+                "palette": [
+                  "#015FCD",
+                  "#3998FB",
+                  "#FFFFFF"
+                ]
+              },
+              {
+                "id": "creative-agency-loft",
+                "title": "Creative Agency Workspace",
+                "category": "Commercial",
+                "location": "Downtown Studio",
+                "duration": "3 Nights",
+                "finish": "Low-Odor Eggshell",
+                "summary": "After-hours commercial repaint featuring energetic cobalt zones and bright collaborative breakout walls.",
+                "image": "/hero.webp",
+                "imageAlt": "Modern painted commercial studio wall transformation",
+                "objectPosition": "72% 42%",
+                "palette": [
+                  "#0166E4",
+                  "#FFE460",
+                  "#14173F"
+                ]
+              },
+              {
+                "id": "custom-kitchen-millwork",
+                "title": "Custom Kitchen Cabinetry",
+                "category": "Cabinets",
+                "location": "Maple Lane Home",
+                "duration": "3 Days",
+                "finish": "Sprayed Lacquer",
+                "summary": "Dust-free cabinet prep and factory-smooth sprayed enamel finish paired with crisp crown molding.",
+                "image": "/hero.webp",
+                "imageAlt": "Precision roller and fine finish paint application",
+                "objectPosition": "88% 58%",
+                "palette": [
+                  "#F8FBFE",
+                  "#FFD938",
+                  "#0166E4"
+                ]
+              },
+              {
+                "id": "skyline-foyer-overhaul",
+                "title": "Two-Story Foyer & Stairwell",
+                "category": "Interior",
+                "location": "Crestview Estates",
+                "duration": "2 Days",
+                "finish": "Washable Velvet",
+                "summary": "High-reach ladder setup and seamless multi-coat coverage across vaulted ceilings and stair stringers.",
+                "image": "/hero.webp",
+                "imageAlt": "High-reach ladder painting work on bright wall",
+                "objectPosition": "85% 78%",
+                "palette": [
+                  "#3998FB",
+                  "#FFFFFF",
+                  "#FFD938"
+                ]
+              },
+              {
+                "id": "boutique-retail-front",
+                "title": "Boutique Storefront & Entry",
+                "category": "Commercial",
+                "location": "Market Square",
+                "duration": "2 Days",
+                "finish": "Scuff-Resistant Satin",
+                "summary": "Eye-catching storefront palette designed for street visibility with fast-curing commercial coatings.",
+                "image": "/hero.webp",
+                "imageAlt": "Vibrant yellow and blue storefront paintwork",
+                "objectPosition": "60% 24%",
+                "palette": [
+                  "#0166E4",
+                  "#FFD938",
+                  "#14173F"
+                ],
+                "featured": true
+              }
+            ],
+            "primaryButton": "Get a Free Quote",
+            "primaryButtonHref": "/contact",
+            "secondaryButton": "View Full Gallery",
+            "secondaryButtonHref": "/gallery"
+          }
+        }
+      },
+      "Reviews": {
+        "variants": {
+          "PaintlyReviews1": {
+            "eyebrow": "Client Reviews",
+            "headingPrefix": "Five-Star Finishes,",
+            "headingHighlight": "Happy",
+            "headingSuffix": "Clients",
+            "description": "Homeowners and business owners share how a crisp finish, spotless cleanup, and on-time delivery changed the way their spaces feel.",
+            "rating": {
+              "score": 4.9,
+              "outOf": 5,
+              "label": "Average client rating",
+              "basedOn": "Based on 1,200+ verified reviews",
+              "starsLabel": "out of 5 stars"
+            },
+            "breakdown": [
+              {
+                "stars": 5,
+                "percent": 92
+              },
+              {
+                "stars": 4,
+                "percent": 6
+              },
+              {
+                "stars": 3,
+                "percent": 1
+              },
+              {
+                "stars": 2,
+                "percent": 1
+              },
+              {
+                "stars": 1,
+                "percent": 0
+              }
+            ],
+            "highlights": [
+              {
+                "value": "94%",
+                "label": "Repeat & referral clients"
+              },
+              {
+                "value": "99%",
+                "label": "Projects finished on time"
+              }
+            ],
+            "sliderLabel": "Client reviews",
+            "prevLabel": "Previous review",
+            "nextLabel": "Next review",
+            "selectLabel": "Show review from",
+            "autoplayMs": 6500,
+            "items": [
+              {
+                "id": "review-sarah-mitchell",
+                "name": "Sarah Mitchell",
+                "role": "Homeowner, Oakridge",
+                "service": "Interior Painting",
+                "rating": 5,
+                "date": "November 2026",
+                "quote": "The team protected every piece of furniture, and the yellow accent wall looks sharper than I imagined. The lines are razor-straight and the house smelled fresh the same evening."
+              },
+              {
+                "id": "review-daniel-brooks",
+                "name": "Daniel Brooks",
+                "role": "Villa Owner, Harbor View",
+                "service": "Exterior Painting",
+                "rating": 5,
+                "date": "October 2026",
+                "quote": "After the first monsoon, our facade still looks brand new. They patched every crack, power washed everything, and finished a day ahead of schedule."
+              },
+              {
+                "id": "review-priya-nair",
+                "name": "Priya Nair",
+                "role": "Studio Director, Downtown",
+                "service": "Commercial & Office",
+                "rating": 5,
+                "date": "September 2026",
+                "quote": "They repainted our whole office over three nights. We walked in Monday morning to fresh walls, no odor, and not a single disrupted meeting."
+              },
+              {
+                "id": "review-marcus-lee",
+                "name": "Marcus Lee",
+                "role": "Homeowner, Maple Lane",
+                "service": "Cabinet Refinishing",
+                "rating": 5,
+                "date": "August 2026",
+                "quote": "I was ready to replace my kitchen cabinets. Paintly refinished them for a fraction of the cost, and the sprayed finish is smoother than the originals ever were."
+              },
+              {
+                "id": "review-aisha-rahman",
+                "name": "Aisha Rahman",
+                "role": "Homeowner, Crestview",
+                "service": "Color Consultation",
+                "rating": 5,
+                "date": "July 2026",
+                "quote": "The color session saved me from a costly mistake. Testing swatches in my own daylight made choosing the right shade for every room simple and stress-free."
+              },
+              {
+                "id": "review-tom-hargrove",
+                "name": "Tom Hargrove",
+                "role": "Shop Owner, Market Square",
+                "service": "Accent & Feature Walls",
+                "rating": 4,
+                "date": "June 2026",
+                "quote": "Our limewash feature wall is now what customers photograph first. The crew was tidy, friendly, and kept to the estimate they gave us."
+              }
+            ],
+            "ctaHeading": "Ready for a space you will love coming home to?",
+            "ctaDescription": "Book a free walkthrough and get a clear, itemized estimate within 24 hours.",
+            "primaryButton": "Get a Free Quote",
+            "primaryButtonHref": "/contact",
+            "secondaryButton": "View Our Gallery",
+            "secondaryButtonHref": "/gallery"
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "PaintlyFAQ1": {
+            "eyebrow": "Common Questions",
+            "headingPrefix": "Answers Before You",
+            "headingHighlight": "Pick",
+            "headingSuffix": "a Color",
+            "description": "Everything homeowners and business owners ask us before booking, from preparation and timelines to paints, pricing, and cleanup.",
+            "items": [
+              {
+                "id": "faq-project-duration",
+                "question": "How long does a typical painting project take?",
+                "answer": "A single room usually takes one to two days, a full home interior three to five days, and most exteriors four to seven days depending on size and weather. You receive a clear schedule with your estimate, and we update you daily if anything changes."
+              },
+              {
+                "id": "faq-quote",
+                "question": "How do I get an accurate quote?",
+                "answer": "Book a complimentary walkthrough and one of our specialists will measure surfaces, check their condition, and discuss finishes with you. You receive a clear, itemized estimate within 24 hours, with no hidden charges."
+              },
+              {
+                "id": "faq-paint-quality",
+                "question": "What kind of paint do you use?",
+                "answer": "We use premium zero-VOC and low-odor paints that are washable, durable, and safe for families, pets, and busy offices. During your color consultation we help you choose the right sheen for every room, from matte to satin."
+              },
+              {
+                "id": "faq-furniture",
+                "question": "Do I need to move my furniture before you arrive?",
+                "answer": "No. Our team moves, covers, and protects your furniture and floors before any paint is opened. We only ask that you clear small valuables and wall hangings, and we put everything back once the walls are dry."
+              },
+              {
+                "id": "faq-color-help",
+                "question": "Can you help me choose colors?",
+                "answer": "Yes. Our color consultation is complimentary. We test swatches on your wall in your own daylight, pair sheens room by room, and make sure the palette suits your flooring and furnishings before you commit."
+              },
+              {
+                "id": "faq-satisfaction",
+                "question": "What if I am not happy with the finish?",
+                "answer": "Every project ends with a detailed walkthrough before sign-off. If anything is not right, we fix it promptly at no extra cost. Your satisfaction is guaranteed, and we do not consider a job finished until you are happy."
+              },
+              {
+                "id": "faq-commercial",
+                "question": "Can you paint offices and shops outside business hours?",
+                "answer": "Absolutely. Our commercial crews work evenings and weekends with low-odor paints, so your team and customers can walk in the next morning to fresh walls and no disruption to daily operations."
+              }
+            ],
+            "supportTitle": "Still have a question?",
+            "supportDescription": "Tell us about your space and a Paintly specialist will get back to you with clear, friendly answers.",
+            "supportButton": "Talk to Our Team",
+            "supportButtonHref": "/contact"
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "PaintlyContact1": {
+            "eyebrow": "Contact Us",
+            "headingPrefix": "Let's Start Your",
+            "headingHighlight": "Color",
+            "headingSuffix": "Story",
+            "description": "Tell us about your space and we will help you plan the finish, the palette, and the schedule. Every request gets a personal reply from a Paintly specialist.",
+            "info": [
+              {
+                "icon": "phone",
+                "label": "Call us",
+                "value": "+1 (555) 014-2290",
+                "href": "tel:+15550142290"
+              },
+              {
+                "icon": "mail",
+                "label": "Email us",
+                "value": "hello@paintly.com",
+                "href": "mailto:hello@paintly.com"
+              },
+              {
+                "icon": "pin",
+                "label": "Visit our studio",
+                "value": "128 Palette Street, Suite 4"
+              },
+              {
+                "icon": "clock",
+                "label": "Working hours",
+                "value": "Mon – Sat, 8:00 AM – 7:00 PM"
+              }
+            ],
+            "badge": "Free quote within 24 hours",
+            "form": {
+              "title": "Request a Free Quote",
+              "subtitle": "Share a few details and we will reply with a clear, itemized estimate.",
+              "fields": {
+                "name": {
+                  "label": "Full name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "Email address",
+                  "placeholder": "you@example.com"
+                },
+                "phone": {
+                  "label": "Phone number",
+                  "placeholder": "Optional"
+                },
+                "service": {
+                  "label": "Service needed",
+                  "placeholder": "Select a service",
+                  "options": [
+                    "Interior Painting",
+                    "Exterior Painting",
+                    "Commercial & Office",
+                    "Cabinet Refinishing",
+                    "Color Consultation",
+                    "Accent & Feature Walls"
+                  ]
+                },
+                "message": {
+                  "label": "Tell us about your space",
+                  "placeholder": "Rooms to paint, current colors, preferred timing…"
+                }
+              },
+              "submit": "Send Request",
+              "sending": "Sending…",
+              "privacyNote": "We only use your details to reply to this request.",
+              "errors": {
+                "required": "This field is required.",
+                "email": "Enter a valid email address.",
+                "submit": "Something went wrong while sending. Please try again."
+              },
+              "success": {
+                "title": "Thank you, request received",
+                "description": "A Paintly specialist will contact you within 24 hours with next steps and your free estimate.",
+                "button": "Send another request"
+              }
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "PaintlyFooter1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Paintly",
+            "logoHref": "/",
+            "tagline": "Transform Your Space with Color",
+            "description": "Professional painting services for homes and offices. Beautiful spaces, happier you.",
+            "cta": {
+              "headingPrefix": "Ready to Bring Your",
+              "headingHighlight": "Colors",
+              "headingSuffix": "to Life?",
+              "description": "Book a free walkthrough and get a clear, itemized estimate within 24 hours.",
+              "primaryButton": "Get a Free Quote",
+              "primaryButtonHref": "/contact",
+              "secondaryButton": "Book a Service",
+              "secondaryButtonHref": "/book-a-service"
+            },
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "name": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "name": "Services",
+                    "href": "/services"
+                  },
+                  {
+                    "name": "Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "name": "Reviews",
+                    "href": "/reviews"
+                  },
+                  {
+                    "name": "About",
+                    "href": "/about"
+                  },
+                  {
+                    "name": "Contact",
+                    "href": "/contact"
+                  }
+                ]
+              },
+              {
+                "title": "Our Services",
+                "links": [
+                  {
+                    "name": "Interior Painting",
+                    "href": "/services/interior-painting"
+                  },
+                  {
+                    "name": "Exterior Painting",
+                    "href": "/services/exterior-painting"
+                  },
+                  {
+                    "name": "Commercial & Office",
+                    "href": "/services/commercial-painting"
+                  },
+                  {
+                    "name": "Cabinet Refinishing",
+                    "href": "/services/cabinet-refinishing"
+                  },
+                  {
+                    "name": "Color Consultation",
+                    "href": "/services/color-consultation"
+                  },
+                  {
+                    "name": "Accent & Feature Walls",
+                    "href": "/services/accent-walls"
+                  }
+                ]
+              }
+            ],
+            "contactTitle": "Get in Touch",
+            "contact": [
+              {
+                "icon": "phone",
+                "label": "Call us",
+                "value": "+1 (555) 014-2290",
+                "href": "tel:+15550142290"
+              },
+              {
+                "icon": "mail",
+                "label": "Email us",
+                "value": "hello@paintly.com",
+                "href": "mailto:hello@paintly.com"
+              },
+              {
+                "icon": "pin",
+                "label": "Visit our studio",
+                "value": "128 Palette Street, Suite 4"
+              },
+              {
+                "icon": "clock",
+                "label": "Working hours",
+                "value": "Mon – Sat, 8:00 AM – 7:00 PM"
+              }
+            ],
+            "socialTitle": "Follow us",
+            "social": [
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com"
+              },
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com"
+              },
+              {
+                "name": "Pinterest",
+                "icon": "pinterest",
+                "href": "https://www.pinterest.com"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com"
+              }
+            ],
+            "bottomBar": {
+              "copyright": "© 2026 Paintly. All rights reserved. Powered by Lestow",
+              "links": [
+                {
+                  "name": "",
+                  "href": ""
+                },
+                {
+                  "name": "",
+                  "href": ""
+                }
+              ],
+              "backToTopLabel": "Back to top"
+            }
+          }
+        }
+      }
+    }
+  }
+}
