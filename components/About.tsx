@@ -325,7 +325,7 @@ export default function About({
       id="about"
       ref={sectionRef}
       aria-labelledby={headingId}
-      className={`${inter.className} relative w-full overflow-hidden bg-white py-16 antialiased sm:py-22 lg:py-28`}
+      className={`${inter.className} relative w-full overflow-hidden bg-white pt-14 pb-8 antialiased sm:pt-20 sm:pb-12 lg:py-28`}
     >
       <div className="relative mx-auto grid max-w-[1280px] grid-cols-1 items-stretch gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:px-[clamp(40px,4.78vw,61px)]">
         {/* Image column */}

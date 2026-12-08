@@ -222,10 +222,10 @@ export default function Footer({
         />
 
         <div className="relative mx-auto max-w-[1280px] px-6 pt-14 pb-7 sm:px-10 sm:pt-18 sm:pb-8 lg:px-[clamp(40px,5vw,72px)]">
-          <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
+          <div className="grid grid-cols-1 gap-x-6 gap-y-10 min-[360px]:grid-cols-2 lg:grid-cols-12 lg:gap-10">
             <div
               style={brandBlock.style}
-              className={`sm:col-span-2 lg:col-span-4 ${brandBlock.className}`}
+              className={`min-[360px]:col-span-2 lg:col-span-4 ${brandBlock.className}`}
             >
               <Link
                 href={data.logoHref}
@@ -315,7 +315,7 @@ export default function Footer({
 
             <div
               style={contactBlock.style}
-              className={`sm:col-span-2 lg:col-span-3 ${contactBlock.className}`}
+              className={`min-[360px]:col-span-2 lg:col-span-3 ${contactBlock.className}`}
             >
               <h3 className={`${poppins.className} text-[16px] text-white`}>
                 {data.contactTitle}
@@ -364,18 +364,36 @@ export default function Footer({
             style={bottomBlock.style}
             className={`mt-14 flex flex-col gap-5 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between ${bottomBlock.className}`}
           >
-            <p className="text-[13.5px] text-white/70">{data.bottomBar.copyright}</p>
+            <p className="text-[13.5px] text-white/70">
+              {data.bottomBar.copyright}
+              {data.bottomBar.poweredBy ? (
+                <>
+                  {" "}
+                  {data.bottomBar.poweredBy.prefix}{" "}
+                  <a
+                    href={data.bottomBar.poweredBy.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`font-medium text-white/90 underline decoration-white/35 underline-offset-4 transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${HOVER}:hover:text-[#FFD938] ${HOVER}:hover:decoration-[#FFD938]`}
+                  >
+                    {data.bottomBar.poweredBy.name}
+                  </a>
+                </>
+              ) : null}
+            </p>
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
-              {data.bottomBar.links.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  className={`inline-flex min-h-[44px] items-center text-[13.5px] text-white/70 transition-colors duration-300 focus-visible:text-white focus-visible:outline-none ${HOVER}:hover:text-white`}
-                >
-                  {link.name}
-                </Link>
-              ))}
+              {data.bottomBar.links
+                .filter((link) => Boolean(link.name && link.href))
+                .map((link) => (
+                  <Link
+                    key={link.name}
+                    href={link.href}
+                    className={`inline-flex min-h-[44px] items-center text-[13.5px] text-white/70 transition-colors duration-300 focus-visible:text-white focus-visible:outline-none ${HOVER}:hover:text-white`}
+                  >
+                    {link.name}
+                  </Link>
+                ))}
 
               <button
                 type="button"

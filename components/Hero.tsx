@@ -98,8 +98,9 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
     <>
       <section
         aria-labelledby={headingId}
-        className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(180deg,#0166DD,#3998FB_70%,#BFE0FF)] antialiased [--u:calc(100vw/1672)] lg:aspect-[1672/941]`}
+        className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(180deg,#0166DD,#3998FB_70%,#BFE0FF)] antialiased`}
       >
+        <div className="relative mx-auto w-full max-w-[1672px] overflow-hidden [--u:calc(min(100vw,1672px)/1672)] lg:aspect-[1672/941]">
         <div className="absolute inset-0 hidden lg:block">
           <Image
             src={data.backgroundImage}
@@ -210,6 +211,7 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
               })}
             </ul>
           </div>
+        </div>
         </div>
       </section>
     </>

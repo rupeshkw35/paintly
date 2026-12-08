@@ -90,7 +90,7 @@ export default function Gallery({
   const current = openIndex === null ? null : photos[openIndex];
   const canScroll = count > perView;
   // Like the reference, the second visible card is raised until you point at another.
-  const active = hovered ?? Math.min(first + (perView > 1 ? 1 : 0), count - 1);
+  const active = hovered ?? Math.min(first + (perView > 2 ? 1 : 0), count - 1);
 
   useEffect(() => {
     const node = sectionRef.current;
@@ -120,7 +120,7 @@ export default function Gallery({
       const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       const step = card.offsetWidth + gap;
       setPerView(Math.max(1, Math.floor((track.clientWidth + gap) / step)));
-      setFirst(Math.round(track.scrollLeft / step));
+      setFirst(Math.min(count - 1, Math.max(0, Math.round(track.scrollLeft / step))));
     };
 
     measure();
@@ -203,12 +203,6 @@ export default function Gallery({
             </h2>
             <p className="mt-3 max-w-[520px] text-[16px] leading-[1.65] text-white/85">{text.description}</p>
           </div>
-          <Link
-            href={text.secondaryButtonHref}
-            className="inline-flex h-12 w-[196px] shrink-0 items-center justify-center rounded-full bg-[#FFD938] text-[14px] font-medium text-[#14173F] shadow-[0_12px_26px_-12px_rgba(190,150,0,0.6)] transition-[translate,background-color] duration-300 hover:-translate-y-0.5 hover:bg-[#FFE460] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-          >
-            {text.secondaryButton}
-          </Link>
         </div>
 
         {count === 0 ? null : (
@@ -290,7 +284,7 @@ export default function Gallery({
                   type="button"
                   onClick={() => slide(1)}
                   aria-label={text.nextModalLabel}
-                  className={`${ARROW} absolute top-[calc(50%-40px)] -right-[72px] -translate-y-1/2 border-[#FFD938] bg-[#FFD938] text-[#14173F] shadow-[0_14px_26px_-14px_rgba(0,30,90,0.8)] hover:border-white hover:bg-white`}
+                  className={`${ARROW} absolute top-[calc(50%-40px)] -right-[72px] -translate-y-1/2 border-[#14173F]/10 bg-white text-[#0166E4] shadow-[0_10px_24px_-14px_rgba(20,40,90,0.5)] hover:bg-[#FFD938] hover:text-[#14173F]`}
                 >
                   <Icon path={PATHS.right} />
                 </button>
@@ -357,6 +351,7 @@ export default function Gallery({
                 <p className="mt-1 text-[14px] leading-[1.55] text-white/75 [@media(max-height:600px)]:hidden">{current.description}</p>
                 <Link
                   href={current.href}
+                  onClick={() => dialogRef.current?.close()}
                   className="mt-3 inline-flex min-h-11 items-center rounded-full bg-[#FFD938] px-6 text-[13px] font-semibold text-[#14173F] transition-colors hover:bg-[#FFE460] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   {current.linkText}

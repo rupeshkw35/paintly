@@ -342,8 +342,15 @@ export interface FooterCta {
   secondaryButtonHref: string;
 }
 
+export interface FooterPoweredBy {
+  prefix: string;
+  name: string;
+  href: string;
+}
+
 export interface FooterBottomBar {
   copyright: string;
+  poweredBy?: FooterPoweredBy;
   links: FooterLink[];
   backToTopLabel: string;
 }

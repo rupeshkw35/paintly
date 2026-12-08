@@ -251,6 +251,7 @@ export default function Reviews({ data = defaultReviewsData }: { data?: ReviewsV
 
   return (
     <section
+      id="testimonial"
       ref={sectionRef}
       aria-labelledby={headingId}
       className={`${inter.className} relative w-full overflow-hidden bg-[#F8FBFE] py-18 antialiased`}

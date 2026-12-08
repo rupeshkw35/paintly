@@ -318,7 +318,7 @@ export default function Services({
     featuredIndex >= 0 ? featuredIndex : Math.min(2, Math.max(count - 1, 0));
 
   const [sectionRef, revealed] = useReveal<HTMLElement>(0.12);
-  const [active, setActive] = useState(startIndex);
+  const [active, setActive] = useState<number | null>(startIndex);
   const [interacted, setInteracted] = useState(false);
   const rowRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const baseId = useId();
@@ -327,7 +327,14 @@ export default function Services({
   if (count === 0) return null;
 
   const select = (index: number) => {
-    if (index === active) return;
+    if (index === active) {
+      if (typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches) {
+        return;
+      }
+      setInteracted(true);
+      setActive(null);
+      return;
+    }
     setInteracted(true);
     setActive(index);
   };
@@ -359,7 +366,7 @@ export default function Services({
       aria-labelledby={headingId}
       className={`${figtree.className} relative w-full overflow-hidden bg-white antialiased`}
     >
-      <div className="relative mx-auto max-w-[1280px] px-5 py-20 sm:px-8 lg:px-[clamp(40px,4.78vw,61px)] lg:py-28">
+      <div className="relative mx-auto max-w-[1280px] px-5 pt-8 pb-16 sm:px-8 sm:pt-12 sm:pb-20 lg:px-[clamp(40px,4.78vw,61px)] lg:py-28">
         {/* Header: heading on the left, intro on the right */}
         <div
           style={header.style}
@@ -426,7 +433,8 @@ export default function Services({
               ? detail.split("·").map((fact) => fact.trim()).filter(Boolean)
               : [];
             const isActive = active === index;
-            const open = isActive && revealed;
+            const isDesktopFallback = active === null && index === startIndex;
+            const open = (isActive || isDesktopFallback) && revealed;
             const rowId = `${baseId}-row-${index}`;
             const panelId = `${baseId}-panel-${index}`;
 
@@ -490,7 +498,11 @@ export default function Services({
                   aria-labelledby={rowId}
                   style={{ gridRow: "1 / -1" }}
                   className={`grid lg:col-start-2 lg:grid-rows-[1fr] ${
-                    isActive ? PANEL_ON : PANEL_OFF
+                    isActive
+                      ? PANEL_ON
+                      : isDesktopFallback
+                        ? `${PANEL_OFF} lg:grid-rows-[1fr]`
+                        : PANEL_OFF
                   }`}
                 >
                   <div className="min-h-0 overflow-hidden lg:h-full lg:overflow-visible">
