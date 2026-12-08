@@ -221,7 +221,7 @@ export default function Footer({
           className="pf-drift-b pointer-events-none absolute -right-24 bottom-10 h-80 w-80 rounded-full bg-[#FFD938]/12 blur-3xl"
         />
 
-        <div className="relative mx-auto max-w-[1280px] px-6 pt-14 pb-7 sm:px-10 sm:pt-18 sm:pb-8 lg:px-[clamp(40px,5vw,72px)]">
+        <div className="relative mx-auto max-w-[1280px] px-6 py-8 sm:px-10 lg:px-[clamp(40px,5vw,72px)]">
           <div className="grid grid-cols-1 gap-x-6 gap-y-10 min-[360px]:grid-cols-2 lg:grid-cols-12 lg:gap-10">
             <div
               style={brandBlock.style}

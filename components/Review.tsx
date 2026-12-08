@@ -254,7 +254,7 @@ export default function Reviews({ data = defaultReviewsData }: { data?: ReviewsV
       id="testimonial"
       ref={sectionRef}
       aria-labelledby={headingId}
-      className={`${inter.className} relative w-full overflow-hidden bg-[#F8FBFE] py-18 antialiased`}
+      className={`${inter.className} relative w-full overflow-hidden bg-[#F8FBFE] py-8 antialiased`}
     >
       <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-8">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">

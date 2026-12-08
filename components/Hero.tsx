@@ -100,7 +100,6 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
         aria-labelledby={headingId}
         className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(180deg,#0166DD,#3998FB_70%,#BFE0FF)] antialiased`}
       >
-        <div className="relative mx-auto w-full max-w-[1672px] overflow-hidden [--u:calc(min(100vw,1672px)/1672)] lg:aspect-[1672/941]">
         <div className="absolute inset-0 hidden lg:block">
           <Image
             src={data.backgroundImage}
@@ -112,7 +111,9 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
           />
         </div>
 
-        <div className="relative px-5 pt-28 pb-8 sm:px-8 lg:static lg:p-0">
+        <div className="relative mx-auto w-full max-w-[1440px] overflow-hidden [--u:calc(min(100vw,1440px)/1672)] lg:aspect-[1672/941]">
+
+        <div className="relative px-5 pt-22 pb-6 sm:px-8 sm:pt-24 sm:pb-8 lg:static lg:p-0">
           <div className="mx-auto max-w-[640px] lg:absolute lg:inset-0 lg:max-w-none">
             {/* Heading: Poppins SemiBold (matches the "Paintly" logo style) */}
             <h1
@@ -142,19 +143,19 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
             </h1>
 
             <p
-              className={`mt-6 max-w-[520px] text-[16px] leading-[1.5] font-normal text-white sm:text-[18px] lg:absolute lg:top-[calc(454*var(--u))] lg:left-[calc(102*var(--u))] lg:mt-0 lg:max-w-none lg:text-[calc(25.5*var(--u))] lg:leading-[calc(34*var(--u))] lg:whitespace-nowrap ${description.className}`}
+              className={`mt-4 max-w-[520px] text-[15px] leading-[1.45] font-normal text-white sm:mt-5 sm:text-[17px] lg:absolute lg:top-[calc(454*var(--u))] lg:left-[calc(102*var(--u))] lg:mt-0 lg:max-w-none lg:text-[calc(25.5*var(--u))] lg:leading-[calc(34*var(--u))] lg:whitespace-nowrap ${description.className}`}
               style={description.style}
             >
               <span className="lg:block">{data.descriptionLine1}</span> <span className="lg:block">{data.descriptionLine2}</span>
             </p>
 
             <div
-              className={`mt-7 flex flex-wrap items-center gap-5 lg:absolute lg:top-[calc(563*var(--u))] lg:left-[calc(101*var(--u))] lg:mt-0 lg:flex-nowrap lg:gap-[calc(35*var(--u))] ${buttons.className}`}
+              className={`mt-5 flex flex-wrap items-center gap-4 sm:mt-6 lg:absolute lg:top-[calc(563*var(--u))] lg:left-[calc(101*var(--u))] lg:mt-0 lg:flex-nowrap lg:gap-[calc(35*var(--u))] ${buttons.className}`}
               style={buttons.style}
             >
               <Link
                 href={data.primaryButtonHref}
-                className={`group inline-flex h-14 items-center gap-5 rounded-full border-l-2 border-white/80 bg-[#FFD938] px-7 text-[15px] font-medium text-[#14173F] shadow-[0_10px_24px_rgba(0,42,115,0.2)] transition-[translate,background-color,box-shadow] duration-300 ${EASE} hover:-translate-y-0.5 hover:bg-[#FFE460] hover:shadow-[0_14px_30px_rgba(0,42,115,0.28)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none lg:h-[calc(71*var(--u))] lg:w-[calc(286*var(--u))] lg:gap-0 lg:pr-[calc(28*var(--u))] lg:pl-[calc(34*var(--u))] lg:text-[calc(20.4*var(--u))]`}
+                className={`group inline-flex h-12 items-center gap-4 rounded-full border-l-2 border-white/80 bg-[#FFD938] px-6 text-[14.5px] font-medium text-[#14173F] shadow-[0_10px_24px_rgba(0,42,115,0.2)] transition-[translate,background-color,box-shadow] duration-300 ${EASE} hover:-translate-y-0.5 hover:bg-[#FFE460] hover:shadow-[0_14px_30px_rgba(0,42,115,0.28)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:h-13 sm:px-7 sm:text-[15px] lg:h-[calc(71*var(--u))] lg:w-[calc(286*var(--u))] lg:gap-0 lg:pr-[calc(28*var(--u))] lg:pl-[calc(34*var(--u))] lg:text-[calc(20.4*var(--u))]`}
               >
                 <span className="whitespace-nowrap">{data.primaryButton}</span>
                 <svg
@@ -173,19 +174,19 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
             </div>
           </div>
 
-          <div className="relative -mx-5 mt-4 aspect-[642/574] [mask-image:linear-gradient(to_bottom,transparent,black_22%,black_84%,transparent)] sm:mx-auto sm:max-w-[640px] sm:[mask-composite:intersect] sm:[mask-image:linear-gradient(to_bottom,transparent,black_22%,black_84%,transparent),linear-gradient(to_right,transparent,black_12%,black_88%,transparent)] lg:hidden">
+          <div className="relative -mx-5 mt-2 h-[200px] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_85%,transparent)] sm:mx-auto sm:h-[250px] sm:max-w-[640px] sm:[mask-composite:intersect] sm:[mask-image:linear-gradient(to_bottom,transparent,black_20%,black_85%,transparent),linear-gradient(to_right,transparent,black_12%,black_88%,transparent)] lg:hidden">
             <Image
               src={data.backgroundImage}
               alt={data.backgroundAlt}
               fill
               loading="eager"
               sizes="(min-width: 640px) 640px, 100vw"
-              className={`object-cover ${imageSettle}`}
+              className={`object-cover object-[82%_18%] ${imageSettle}`}
             />
           </div>
 
           <div
-            className={`relative z-10 mx-auto -mt-12 w-full max-w-[640px] rounded-[24px] bg-white/97 p-2 shadow-[0_20px_50px_rgba(1,45,120,0.18)] lg:absolute lg:top-[calc(702*var(--u))] lg:left-[calc(326*var(--u))] lg:m-0 lg:h-[calc(114*var(--u))] lg:w-[calc(1020*var(--u))] lg:max-w-none lg:rounded-[calc(34*var(--u))] lg:p-0 ${featureCard.className}`}
+            className={`relative z-10 mx-auto -mt-8 w-full max-w-[640px] rounded-[22px] bg-white/97 p-1.5 shadow-[0_20px_50px_rgba(1,45,120,0.18)] sm:-mt-10 sm:rounded-[24px] sm:p-2 lg:absolute lg:top-[calc(702*var(--u))] lg:left-[calc(326*var(--u))] lg:m-0 lg:h-[calc(114*var(--u))] lg:w-[calc(1020*var(--u))] lg:max-w-none lg:rounded-[calc(34*var(--u))] lg:p-0 ${featureCard.className}`}
             style={featureCard.style}
           >
             <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[18px] bg-slate-200/70 sm:grid-cols-4 lg:h-full lg:grid-cols-[271fr_269fr_200fr_280fr] lg:gap-0 lg:overflow-visible lg:rounded-none lg:bg-transparent">
@@ -196,10 +197,10 @@ export default function Hero({ data = defaultHeroData }: { data?: HeroVariantDat
                 return (
                   <li
                     key={`${feature.line1}-${feature.line2}`}
-                    className={`group flex flex-col items-center gap-2.5 bg-white text-center max-lg:px-3 max-lg:py-4 lg:relative lg:flex-row lg:gap-[calc(17*var(--u))] lg:bg-transparent lg:pl-[calc(37*var(--u))] lg:text-left lg:not-last:after:absolute lg:not-last:after:top-1/2 lg:not-last:after:right-0 lg:not-last:after:h-[calc(50*var(--u))] lg:not-last:after:w-px lg:not-last:after:-translate-y-1/2 lg:not-last:after:bg-slate-200 ${item.className}`}
+                    className={`group flex flex-col items-center gap-2 bg-white text-center max-lg:px-2.5 max-lg:py-3 lg:relative lg:flex-row lg:gap-[calc(17*var(--u))] lg:bg-transparent lg:pl-[calc(37*var(--u))] lg:text-left lg:not-last:after:absolute lg:not-last:after:top-1/2 lg:not-last:after:right-0 lg:not-last:after:h-[calc(50*var(--u))] lg:not-last:after:w-px lg:not-last:after:-translate-y-1/2 lg:not-last:after:bg-slate-200 ${item.className}`}
                     style={item.style}
                   >
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#EAF3FF] p-[11px] text-[#0266E6] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-110 motion-reduce:transition-none lg:block lg:h-[calc(46*var(--u))] lg:w-[calc(43*var(--u))] lg:rounded-none lg:bg-transparent lg:p-0">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#EAF3FF] p-2 text-[#0266E6] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-110 motion-reduce:transition-none sm:h-10 sm:w-10 sm:p-2.5 lg:block lg:h-[calc(46*var(--u))] lg:w-[calc(43*var(--u))] lg:rounded-none lg:bg-transparent lg:p-0">
                       <Icon />
                     </span>
                     <span className="text-[12.5px] leading-[1.4] font-medium text-[#14173F] sm:text-[13.5px] lg:text-[calc(14.7*var(--u))] lg:leading-[calc(23*var(--u))] lg:whitespace-nowrap">

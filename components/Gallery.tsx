@@ -177,7 +177,7 @@ export default function Gallery({
       id="gallery"
       ref={sectionRef}
       aria-labelledby={headingId}
-      className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(160deg,#0157C3,#0166DD)] py-20 text-[#14173F] antialiased lg:py-28`}
+      className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(160deg,#0157C3,#0166DD)] py-8 text-[#14173F] antialiased`}
     >
       <style>{KEYFRAMES}</style>
 

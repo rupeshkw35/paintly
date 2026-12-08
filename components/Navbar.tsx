@@ -171,7 +171,7 @@ function NavbarContent({ data, pathname }: { data: HeaderVariantData; pathname: 
 
   return (
     <header
-      className={`${inter.className} fixed inset-x-0 top-0 z-40 font-medium antialiased [--u:calc(100vw/1672)] transition-[opacity,translate] duration-700 ${EASE} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
+      className={`${inter.className} fixed inset-x-0 top-0 z-40 font-medium antialiased [--u:calc(min(100vw,1440px)/1672)] transition-[opacity,translate] duration-700 ${EASE} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
         mounted ? "translate-y-0 opacity-100" : "-translate-y-3 opacity-0"
       }`}
     >
@@ -190,7 +190,7 @@ function NavbarContent({ data, pathname }: { data: HeaderVariantData; pathname: 
         }`}
       />
 
-      <div ref={barRef} className="relative flex h-19 items-center justify-between gap-3 px-5 sm:px-8 lg:block lg:h-[calc(136*var(--u))] lg:px-0">
+      <div ref={barRef} className="relative mx-auto flex h-19 w-full max-w-[1440px] items-center justify-between gap-3 px-5 sm:px-8 lg:block lg:h-[calc(136*var(--u))] lg:px-0">
         <Link
           href="/"
           onClick={(event) => handleNavClick(event, "/")}

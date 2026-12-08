@@ -185,7 +185,7 @@ export default function Contact({
       id="contact"
       ref={sectionRef}
       aria-labelledby={headingId}
-      className={`${inter.className} relative w-full overflow-hidden bg-white py-18 antialiased`}
+      className={`${inter.className} relative w-full overflow-hidden bg-white py-8 antialiased`}
     >
       <div aria-hidden="true" className="pointer-events-none absolute -top-32 -right-24 h-[420px] w-[420px] rounded-full bg-[#0166DD]/5" />
       <div className="relative mx-auto w-full max-w-[1280px] px-5 sm:px-8">

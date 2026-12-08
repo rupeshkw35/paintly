@@ -366,7 +366,7 @@ export default function Services({
       aria-labelledby={headingId}
       className={`${figtree.className} relative w-full overflow-hidden bg-white antialiased`}
     >
-      <div className="relative mx-auto max-w-[1280px] px-5 pt-8 pb-16 sm:px-8 sm:pt-12 sm:pb-20 lg:px-[clamp(40px,4.78vw,61px)] lg:py-28">
+      <div className="relative mx-auto max-w-[1280px] px-5 py-8 sm:px-8 lg:px-[clamp(40px,4.78vw,61px)]">
         {/* Header: heading on the left, intro on the right */}
         <div
           style={header.style}

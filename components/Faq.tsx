@@ -69,7 +69,7 @@ export default function FAQ({ data = defaultFaqData }: { data?: FAQVariantData }
       id="faq"
       ref={sectionRef}
       aria-labelledby={headingId}
-      className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(160deg,#0157C3,#0166DD)] py-18 antialiased`}
+      className={`${inter.className} relative w-full overflow-hidden bg-[linear-gradient(160deg,#0157C3,#0166DD)] py-8 antialiased`}
     >
       <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-16">
